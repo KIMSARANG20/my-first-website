@@ -101,7 +101,7 @@
   font-family: Arial, Helvetica, sans-serif;
   color: rgb(214, 226, 229);
   font-size: 24px;
-  max-width: 65%;
+  max-width: 100%;
   line-height: 1.5;
   justify-content: center;
 }
@@ -789,6 +789,7 @@
   padding: 80px 8%;
   background: #0b0b0b;
   color: white;
+  background: transparent;
 }
 
 .testimonials-heading {
@@ -907,67 +908,6 @@
   font-style: italic;
   line-height: 1.8;
   margin-top: 25px;
-}
-
-/* TABLET */
-
-@media (max-width: 1024px) {
-  .testimonial-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-/* MOBILE */
-
-@media (max-width: 600px) {
-  .testimonials {
-    padding: 60px 5%;
-  }
-
-  .testimonial-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .testimonial-card {
-    min-height: auto;
-  }
-
-  .testimonials-heading h2 {
-    font-size: 25px;
-  }
-
-  @media (max-width: 900px) {
-
-  .contact-container {
-    grid-template-columns: 1fr;
-  }
-
-  .footer-container {
-    grid-template-columns: 1fr 1fr;
-  }
-
-}
-
-@media (max-width: 600px) {
-
-  .contact {
-    padding: 60px 5%;
-  }
-
-  .form-row {
-    grid-template-columns: 1fr;
-  }
-
-  .footer-container {
-    grid-template-columns: 1fr;
-    gap: 35px;
-  }
-
-  .footer-bottom {
-    flex-direction: column;
-  }
-
-}
 }
 
 /* CONTACT SECTION */
@@ -1187,63 +1127,11 @@
   letter-spacing: 2px;
 }
 
-/* TABLET */
-
-@media (max-width: 1024px) {
-  .testimonial-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-/* MOBILE */
-
-@media (max-width: 600px) {
-  .testimonials {
-    padding: 60px 5%;
-  }
-
-  .testimonial-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .testimonial-card {
-    min-height: auto;
-  }
-
-  .testimonials-heading h2 {
-    font-size: 25px;
-  }
-
-  @media (max-width: 900px) {
-
-  .contact-container {
-    grid-template-columns: 1fr;
-  }
-
-  .footer-container {
-    grid-template-columns: 1fr 1fr;
-  }
-
-}
-
+/* RESPONSIVE DESIGN */
 @media (max-width: 600px) {
 
-  .contact {
-    padding: 60px 5%;
+  .name {
+    font-size: 32px;
   }
 
-  .form-row {
-    grid-template-columns: 1fr;
-  }
-
-  .footer-container {
-    grid-template-columns: 1fr;
-    gap: 35px;
-  }
-
-  .footer-bottom {
-    flex-direction: column;
-  }
-
-}
 }

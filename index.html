@@ -10,24 +10,28 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
   </head>
   <body>
-    <!-- NAVBAR -->
-    <nav class="nav">
-      <div class="nav-brand">PORTFOLIO</div>
+<!-- NAVBAR -->
+<nav class="nav">
+  <div class="nav-brand">PORTFOLIO</div>
 
-      <ul class="nav-links">
-        <li><a href="about.html">About</a></li>
-        <li><a href="tech.html">Tech</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="experience.html">Experience</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-      <div>
-        <button class="btn-login">Login</button>
-        <button class="btn-signup">Sign Up</button>
-      </div>
-    </nav>
+  <ul class="nav-links">
+    <li><a href="about.html">About</a></li>
+    <li><a href="tech.html">Tech</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
 
+  <div class="nav-buttons">
+    <button class="btn-login">Login</button>
+    <button class="btn-signup">Sign Up</button>
+  </div>
+
+  <button class="menu-toggle" aria-label="Open navigation menu">
+    ☰
+  </button>
+</nav>
     <!-- HERO SECTION -->
     <section class="hero">
       <p class="greeting">A PROGRESSIVE DEVELOPER</p>
@@ -561,4 +565,13 @@
 
 </footer>
   </body>
+
+  <script>
+  const menuToggle = document.querySelector(".menu-toggle");
+  const navLinks = document.querySelector(".nav-links");
+
+  menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+  });
+</script>
 </html>
